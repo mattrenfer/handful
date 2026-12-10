@@ -111,6 +111,11 @@ export default function SignUpPage() {
             ) : (
                 <>
                     <h1 className="font-display text-2xl">Create an account</h1>
+                    {/* First thing people read, because they look for a privacy promise before typing anything.
+                        It promises only what RLS enforces: accounts are kept apart from each other. */}
+                    <p className="mt-3">
+                        Your clients, tasks and notes are private to your account. Other users can&apos;t see them.
+                    </p>
 
                     <form className="mt-5 flex flex-col gap-5" onSubmit={handleSubmitSignup(handleSubmit)}>
                         {error && (
